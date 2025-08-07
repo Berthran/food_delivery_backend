@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-(4byo9_2^lhkas1=2+#3nm8xn6w=eg83xauzul!d=*u0mhjsez
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = False
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ["food-api-42bd.onrender.com"]
 
 
 # Application definition
